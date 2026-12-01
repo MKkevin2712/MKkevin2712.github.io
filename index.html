@@ -97,7 +97,7 @@
 
   <!-- ===== Bandeau d'indicateurs ===== -->
   <div class="ticker" aria-label="Indicateurs de mes projets">
-    <div class="ticker-track"><span><em>AUC</em> 0,79</span><span><em>Gini</em> 0,58</span><span><em>KS</em> 0,44</span><span><em>PD calibrée</em> 8,00 % / 8,07 %</span><span><em>LGD</em> 60 %</span><span><em>Seuil d'octroi</em> PD &lt; 14,3 %</span><span><em>Score</em> 600 pts · PDO 20</span><span><em>Ventes DVF</em> 608 226</span><span><em>Tests dbt</em> 25</span><span><em>Tests pytest</em> 34 + 46</span><span><em>AUC</em> 0,79</span><span><em>Gini</em> 0,58</span><span><em>KS</em> 0,44</span><span><em>PD calibrée</em> 8,00 % / 8,07 %</span><span><em>LGD</em> 60 %</span><span><em>Seuil d'octroi</em> PD &lt; 14,3 %</span><span><em>Score</em> 600 pts · PDO 20</span><span><em>Ventes DVF</em> 608 226</span><span><em>Tests dbt</em> 25</span><span><em>Tests pytest</em> 34 + 46</span></div>
+    <div class="ticker-track"><span><em>AUC</em> 0,79</span><span><em>Gini</em> 0,58</span><span><em>KS</em> 0,44</span><span><em>PD calibrée</em> 8,00 % / 8,07 %</span><span><em>LGD</em> 60 %</span><span><em>Seuil d'octroi</em> PD &lt; 14,3 %</span><span><em>Score</em> 600 pts · PDO 20</span><span><em>Ventes DVF</em> 608 226</span><span><em>Tests dbt</em> 25</span><span><em>RAG</em> 96 % de bons extraits</span><span><em>Réponses exactes</em> 87 %</span><span><em>Tests pytest</em> 34 + 38 + 46</span><span><em>AUC</em> 0,79</span><span><em>Gini</em> 0,58</span><span><em>KS</em> 0,44</span><span><em>PD calibrée</em> 8,00 % / 8,07 %</span><span><em>LGD</em> 60 %</span><span><em>Seuil d'octroi</em> PD &lt; 14,3 %</span><span><em>Score</em> 600 pts · PDO 20</span><span><em>Ventes DVF</em> 608 226</span><span><em>Tests dbt</em> 25</span><span><em>RAG</em> 96 % de bons extraits</span><span><em>Réponses exactes</em> 87 %</span><span><em>Tests pytest</em> 34 + 38 + 46</span></div>
   </div>
 
   <!-- ===== Chiffres clés ===== -->
@@ -120,7 +120,7 @@
         <div class="info-cards">
           <div class="info-card">
             <svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            <b>Projets</b><span>10 dépôts · 3 projets data en ligne</span>
+            <b>Projets</b><span>11 dépôts · 4 projets data en ligne</span>
           </div>
           <div class="info-card">
             <svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="5" fill="none" stroke-width="2"/><path d="M8.5 13.5L7 22l5-3 5 3-1.5-8.5" fill="none" stroke-width="2" stroke-linejoin="round"/></svg>
@@ -167,8 +167,8 @@
         <div class="service-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke-width="2"/><path d="M16.5 16.5L21 21" stroke-width="2" stroke-linecap="round"/><path d="M8 13v-2M11 13V8M14 13v-3" stroke-width="2" stroke-linecap="round"/></svg></div>
         <h3>Data science &amp; analyse</h3>
         <p>Exploration et préparation des données, modèles statistiques et machine learning, validation hors
-          échantillon et explication des décisions avec SHAP.</p>
-        <ul class="chips"><li>Python</li><li>LightGBM</li><li>SHAP</li><li>Économétrie</li></ul>
+          échantillon et explication des décisions avec SHAP. IA générative : assistants RAG sourcés et évalués.</p>
+        <ul class="chips"><li>Python</li><li>LightGBM</li><li>SHAP</li><li>Économétrie</li><li>RAG</li></ul>
         <a class="service-link" href="https://www.kaggle.com/kevinnkameni" target="_blank" rel="noopener">Voir mes notebooks Kaggle</a>
       </article>
       <article class="service reveal">
@@ -209,6 +209,25 @@
     </article>
 
     <article class="project reverse reveal">
+      <a class="project-img" href="https://github.com/MKkevin2712/rag-rapports-bancaires" target="_blank" rel="noopener">
+        <img src="assets/img/rag.png" alt="Assistant RAG : question sur le ratio CET1 de BNP Paribas, réponse et page source citée" loading="lazy">
+      </a>
+      <div class="project-body">
+        <p class="project-kicker">IA générative · Analyse financière</p>
+        <h3>Assistant IA d'analyse de rapports bancaires</h3>
+        <p>Un assistant <strong>RAG</strong> qui lit les <strong>2&nbsp;734 pages</strong> des rapports annuels 2025 de BNP Paribas,
+          Société Générale et Crédit Agricole : réponses <strong>citant la page source</strong> et extraction structurée des
+          indicateurs (PNB, coût du risque, CET1). LLM en local, recherche hybride (<strong>96 %</strong> de bons extraits),
+          <strong>87 % de réponses exactes</strong> sur 30 questions vérifiées à la main et aucune réponse inventée sur les
+          questions pièges.</p>
+        <ul class="chips"><li>Python</li><li>LangChain</li><li>Ollama</li><li>Chroma</li><li>Pydantic</li><li>Streamlit</li></ul>
+        <div class="links">
+          <a href="https://github.com/MKkevin2712/rag-rapports-bancaires" target="_blank" rel="noopener">Code</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="project reveal">
       <a class="project-img" href="https://mkkevin2712.github.io/dvf-pipeline/" target="_blank" rel="noopener">
         <img src="assets/img/dvf.png" alt="Tableau de bord des prix de l'immobilier en France" loading="lazy">
       </a>
@@ -227,7 +246,7 @@
       </div>
     </article>
 
-    <article class="project reveal">
+    <article class="project reverse reveal">
       <a class="project-img" href="https://github.com/MKkevin2712/forex-bot" target="_blank" rel="noopener">
         <img src="assets/img/forex.png" alt="Tableau de bord du bot de trading forex" loading="lazy">
       </a>
@@ -261,8 +280,8 @@
         <ul class="chips"><li>Régression logistique</li><li>Économétrie</li><li>Séries temporelles</li><li>LightGBM</li><li>Optuna</li><li>SHAP</li><li>scikit-learn</li></ul>
       </div>
       <div class="skill-card reveal">
-        <h3>Langages</h3>
-        <ul class="chips"><li>Python</li><li>SQL</li><li>R</li><li>Stata</li><li>SAS <em>(en formation)</em></li></ul>
+        <h3>IA générative</h3>
+        <ul class="chips"><li>RAG</li><li>LLM en local (Ollama)</li><li>LangChain</li><li>Chroma</li><li>Embeddings</li><li>Pydantic</li></ul>
       </div>
       <div class="skill-card reveal">
         <h3>Données</h3>
@@ -273,8 +292,8 @@
         <ul class="chips"><li>FastAPI</li><li>Docker</li><li>Streamlit</li><li>React / TypeScript</li><li>Git &amp; GitHub Actions</li><li>pytest</li></ul>
       </div>
       <div class="skill-card reveal">
-        <h3>Langues</h3>
-        <ul class="chips"><li>Français : langue maternelle</li><li>Anglais : intermédiaire</li></ul>
+        <h3>Langages &amp; langues</h3>
+        <ul class="chips"><li>Python</li><li>SQL</li><li>R</li><li>Stata</li><li>SAS <em>(en formation)</em></li><li>Français : langue maternelle</li><li>Anglais : intermédiaire</li></ul>
       </div>
     </div>
   </section>
